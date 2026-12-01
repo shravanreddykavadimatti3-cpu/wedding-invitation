@@ -1,0 +1,1555 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Wedding Invitation | Chaitra & Vinayakreddy</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600;700&family=Great+Vibes&family=Montserrat:wght@300;400;500;600&display=swap" rel="stylesheet">
+
+<style>
+:root {
+  --ivory: #FFF9F5;
+  --cream: #F5E6E2;
+  --gold: #D6B77C;
+  --darkgold: #AA8750;
+  --dusty: #B87982;
+  --blush: #E8C7C6;
+  --brown: #704C50;
+  --text: #765D5D;
+  --white: #FFFFFF;
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html { scroll-behavior: smooth; }
+
+body {
+  background: var(--ivory);
+  color: var(--text);
+  font-family: 'Montserrat', sans-serif;
+}
+
+a { text-decoration: none; color: inherit; }
+
+h1, h2, h3 {
+  font-family: 'Cormorant Garamond', serif;
+  font-weight: 500;
+}
+
+.script {
+  font-family: 'Great Vibes', cursive;
+  color: var(--darkgold);
+}
+
+.section {
+  padding: 100px 7%;
+  text-align: center;
+}
+
+.section-label {
+  font-size: 11px;
+  letter-spacing: 5px;
+  text-transform: uppercase;
+  color: var(--darkgold);
+  margin-bottom: 20px;
+}
+
+.section-title {
+  font-size: clamp(40px, 6vw, 65px);
+  color: var(--brown);
+}
+
+.gold-line {
+  width: 85px;
+  height: 1px;
+  background: var(--gold);
+  margin: 25px auto;
+}
+
+.btn {
+  display: inline-block;
+  padding: 16px 35px;
+  background: var(--dusty);
+  border: 1px solid var(--gold);
+  color: white;
+  font-size: 11px;
+  letter-spacing: 2px;
+  text-transform: uppercase;
+  transition: .3s;
+}
+
+.btn:hover {
+  background: var(--gold);
+  color: var(--brown);
+}
+
+/* NAVIGATION */
+
+header {
+  position: fixed;
+  top: 0;
+  width: 100%;
+  z-index: 100;
+  background: rgba(255,249,245,.96);
+  backdrop-filter: blur(12px);
+  border-bottom: 1px solid var(--gold);
+}
+
+.navbar {
+  min-height: 78px;
+  padding: 10px 6%;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.logo {
+  font-family: 'Cormorant Garamond', serif;
+  font-size: 28px;
+  color: var(--dusty);
+  letter-spacing: 3px;
+}
+
+.logo small {
+  display: block;
+  text-align: center;
+  font-family: 'Montserrat', sans-serif;
+  font-size: 8px;
+  letter-spacing: 4px;
+}
+
+.nav-links {
+  display: flex;
+  list-style: none;
+  gap: 28px;
+}
+
+.nav-links a {
+  font-size: 10px;
+  letter-spacing: 2px;
+  text-transform: uppercase;
+}
+
+.nav-links a:hover { color: var(--darkgold); }
+
+.menu-btn {
+  display: none;
+  background: none;
+  border: none;
+  font-size: 25px;
+  color: var(--brown);
+}
+
+/* HERO */
+
+.hero {
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  position: relative;
+  padding: 120px 20px 70px;
+  background:
+    linear-gradient(rgba(65,37,42,.48),rgba(65,37,42,.58)),
+    url('https://images.unsplash.com/photo-1519741497674-611481863552?auto=format&fit=crop&w=2000&q=85') center/cover;
+  color: white;
+}
+
+.hero:before {
+  content: "";
+  position: absolute;
+  inset: 18px;
+  border: 1px solid var(--gold);
+}
+
+.hero-content {
+  position: relative;
+  z-index: 2;
+  animation: appear 1.5s ease;
+}
+
+.hero .small-title {
+  font-size: 11px;
+  letter-spacing: 6px;
+  text-transform: uppercase;
+}
+
+.hero .script {
+  color: #F0D5B0;
+  font-size: clamp(45px,8vw,85px);
+  margin: 25px 0;
+}
+
+.hero h1 {
+  font-size: clamp(42px,8vw,100px);
+  color: white;
+  line-height: 1.15;
+}
+
+.ampersand {
+  color: var(--gold);
+  font-family: 'Great Vibes', cursive;
+  font-size: 65px;
+}
+
+.hero-date {
+  margin: 30px 0;
+  font-size: 17px;
+  letter-spacing: 4px;
+}
+
+.hero .btn { margin-top: 10px; }
+
+/* INVITATION */
+
+.intro {
+  background: var(--cream);
+  position: relative;
+  overflow: hidden;
+}
+
+.intro-content {
+  max-width: 800px;
+  margin: auto;
+}
+
+.intro .script { font-size: 55px; }
+
+.intro p {
+  font-size: 15px;
+  line-height: 2.2;
+  margin-top: 20px;
+}
+
+.flower {
+  position: absolute;
+  font-size: 100px;
+  color: rgba(184,121,130,.17);
+}
+
+.flower.left { left: 2%; top: 15%; }
+.flower.right { right: 2%; bottom: 10%; }
+
+/* COUPLE */
+
+.couple-grid {
+  display: grid;
+  grid-template-columns: 1fr 100px 1fr;
+  max-width: 950px;
+  margin: 55px auto 0;
+  align-items: center;
+  gap: 20px;
+}
+
+.person img {
+  width: 100%;
+  max-width: 330px;
+  height: 430px;
+  object-fit: cover;
+  border: 7px solid white;
+  outline: 1px solid var(--gold);
+  outline-offset: 4px;
+}
+
+.person h3 {
+  font-size: 42px;
+  color: var(--brown);
+  margin-top: 25px;
+}
+
+.person p {
+  font-size: 11px;
+  letter-spacing: 3px;
+  margin-top: 8px;
+}
+
+.couple-heart {
+  font-family: 'Great Vibes', cursive;
+  color: var(--dusty);
+  font-size: 65px;
+}
+
+/* COUNTDOWN */
+
+.countdown-section {
+  background:
+    linear-gradient(rgba(65,37,42,.8),rgba(65,37,42,.8)),
+    url('https://images.unsplash.com/photo-1519225421980-715cb0215aed?auto=format&fit=crop&w=1800&q=85') center/cover fixed;
+  color: white;
+}
+
+.countdown-section .section-title { color: white; }
+
+.countdown {
+  display: flex;
+  justify-content: center;
+  gap: 25px;
+  flex-wrap: wrap;
+  margin: 45px 0;
+}
+
+.time-box {
+  min-width: 115px;
+  padding: 25px 15px;
+  border: 1px solid var(--gold);
+  background: rgba(184,121,130,.15);
+}
+
+.time-box strong {
+  display: block;
+  font-family: 'Cormorant Garamond', serif;
+  font-size: 48px;
+  font-weight: 500;
+}
+
+.time-box span {
+  font-size: 10px;
+  letter-spacing: 3px;
+  text-transform: uppercase;
+}
+
+/* WEDDING DETAILS */
+
+.events { background: var(--cream); }
+
+.event-grid {
+  display: grid;
+  grid-template-columns: repeat(3,1fr);
+  gap: 25px;
+  max-width: 1150px;
+  margin: 50px auto 0;
+}
+
+.event-card {
+  background: var(--ivory);
+  border: 1px solid var(--gold);
+  padding: 40px 20px;
+  transition: .4s;
+}
+
+.event-card:hover {
+  transform: translateY(-8px);
+  box-shadow: 0 15px 35px rgba(112,76,80,.1);
+}
+
+.event-icon {
+  font-size: 38px;
+  color: var(--dusty);
+}
+
+.event-card h3 {
+  font-size: 32px;
+  margin: 20px 0;
+  color: var(--brown);
+}
+
+.event-card p {
+  font-size: 13px;
+  line-height: 2.2;
+}
+
+/* LARGE WEDDING DATE AND TIME */
+
+.wedding-highlight {
+  background: var(--ivory);
+  border: 1px solid var(--gold);
+  padding: 45px 20px;
+  margin: 45px auto 0;
+  max-width: 950px;
+}
+
+.wedding-date {
+  font-family: 'Cormorant Garamond', serif;
+  font-size: clamp(38px,7vw,68px);
+  color: var(--dusty);
+  font-weight: 600;
+  margin: 20px 0;
+}
+
+.wedding-time {
+  font-family: 'Cormorant Garamond', serif;
+  font-size: clamp(32px,5vw,48px);
+  color: var(--darkgold);
+  margin: 15px 0;
+}
+
+.wedding-venue {
+  font-family: 'Cormorant Garamond', serif;
+  font-size: clamp(28px,5vw,44px);
+  color: var(--brown);
+  line-height: 1.3;
+  margin: 20px auto;
+}
+
+.wedding-address {
+  font-size: 16px;
+  letter-spacing: 1px;
+  line-height: 2;
+  color: var(--text);
+}
+
+/* LOCATION */
+
+.venue {
+  background: var(--ivory);
+}
+
+.venue-card {
+  max-width: 900px;
+  margin: 40px auto;
+  padding: 55px 25px;
+  background: var(--cream);
+  border: 1px solid var(--gold);
+}
+
+.venue-card h3 {
+  font-size: clamp(32px,5vw,48px);
+  color: var(--brown);
+  line-height: 1.3;
+}
+
+.venue-card p {
+  font-size: 16px;
+  line-height: 2;
+  margin: 20px 0;
+}
+
+.location-btn {
+  display: inline-block;
+  background: var(--dusty);
+  color: white;
+  border: 1px solid var(--gold);
+  padding: 17px 40px;
+  margin-top: 20px;
+  letter-spacing: 3px;
+  font-size: 12px;
+  transition: .3s;
+}
+
+.location-btn:hover {
+  background: var(--gold);
+  color: var(--brown);
+}
+
+/* CONTACT */
+
+.contact {
+  background: var(--cream);
+}
+
+.contact-numbers {
+  display: flex;
+  justify-content: center;
+  gap: 35px;
+  flex-wrap: wrap;
+  margin: 40px 0;
+}
+
+.contact-numbers a {
+  font-size: 16px;
+  color: var(--darkgold);
+}
+
+/* FOOTER */
+
+footer {
+  background: var(--brown);
+  color: var(--ivory);
+  padding: 70px 20px 25px;
+  text-align: center;
+}
+
+footer .script {
+  font-size: 60px;
+  color: var(--gold);
+}
+
+footer h2 {
+  font-size: 45px;
+  margin: 15px;
+}
+
+footer p {
+  font-size: 12px;
+  letter-spacing: 2px;
+  line-height: 2.4;
+}
+
+.footer-bottom {
+  border-top: 1px solid rgba(255,255,255,.2);
+  margin-top: 40px;
+  padding-top: 20px;
+  font-size: 10px;
+}
+
+@keyframes appear {
+  from { opacity: 0; transform: translateY(30px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+/* MOBILE */
+
+@media(max-width:850px) {
+  .nav-links {
+    display: none;
+    position: absolute;
+    top: 78px;
+    left: 0;
+    width: 100%;
+    background: var(--ivory);
+    flex-direction: column;
+    padding: 25px;
+    text-align: center;
+    gap: 25px;
+    border-bottom: 1px solid var(--gold);
+  }
+
+  .nav-links.active { display: flex; }
+  .menu-btn { display: block; }
+
+  .couple-grid {
+    grid-template-columns: 1fr;
+    gap: 30px;
+  }
+
+  .person img { height: 380px; }
+
+  .event-grid { grid-template-columns: 1fr; }
+}
+
+@media(max-width:520px) {
+  .section { padding: 75px 6%; }
+
+  .hero:before { inset: 10px; }
+
+  .hero-date {
+    font-size: 12px;
+    letter-spacing: 2px;
+  }
+
+  .countdown { gap: 10px; }
+
+  .time-box {
+    min-width: 70px;
+    padding: 15px 8px;
+  }
+
+  .time-box strong { font-size: 32px; }
+  .time-box span { font-size: 7px; letter-spacing: 1px; }
+
+  .contact-numbers {
+    flex-direction: column;
+    gap: 20px;
+  }
+
+  .wedding-highlight { padding: 30px 12px; }
+}
+
+/* OPENING REVEAL — ORIGINAL IVORY, BLUSH AND GOLD THEME */
+.opening-screen {
+  position: fixed;
+  inset: 0;
+  z-index: 1000;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 22px;
+  background:
+    radial-gradient(circle at 50% 15%, rgba(232,199,198,.34), transparent 42%),
+    var(--ivory);
+  transition: opacity 1s ease, visibility 1s ease, transform 1s ease;
+}
+.opening-screen:before {
+  content: "";
+  position: absolute;
+  inset: 14px;
+  border: 1px solid var(--gold);
+  pointer-events: none;
+}
+.opening-screen.closed {
+  opacity: 0;
+  visibility: hidden;
+  transform: scale(1.035);
+}
+.opening-frame {
+  position: relative;
+  width: min(100%, 440px);
+  padding: 48px 22px 42px;
+  text-align: center;
+  border: 1px solid rgba(214,183,124,.75);
+  background: rgba(255,255,255,.42);
+  animation: openingRise 1.2s ease both;
+}
+.opening-kicker {
+  font-size: 10px;
+  letter-spacing: 4px;
+  color: var(--darkgold);
+}
+.opening-flower {
+  color: var(--dusty);
+  font-size: 48px;
+  margin: 22px 0 8px;
+  animation: flowerTurn 12s linear infinite;
+}
+.opening-script {
+  font-size: 35px;
+  margin: 8px 0 15px;
+}
+.opening-frame h1 {
+  color: var(--brown);
+  font-size: clamp(34px, 8vw, 48px);
+  line-height: 1.25;
+}
+.opening-frame h1 span {
+  display: block;
+  color: var(--darkgold);
+  font-family: 'Great Vibes', cursive;
+  font-size: 45px;
+}
+.opening-date {
+  color: var(--text);
+  font-size: 11px;
+  letter-spacing: 3px;
+  margin: 18px 0 5px;
+}
+.opening-button { margin-top: 25px; }
+.opening-note {
+  margin-top: 25px;
+  color: var(--darkgold);
+  font-family: 'Great Vibes', cursive;
+  font-size: 25px;
+}
+@keyframes openingRise {
+  from { opacity: 0; transform: translateY(24px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+@keyframes flowerTurn {
+  to { transform: rotate(360deg); }
+}
+
+/* BACKGROUND MUSIC CONTROL */
+.music-toggle {
+  position: fixed;
+  z-index: 150;
+  right: max(14px, calc((100vw - 480px) / 2 + 14px));
+  bottom: 18px;
+  border: 1px solid var(--gold);
+  background: var(--dusty);
+  color: white;
+  padding: 12px 17px;
+  border-radius: 30px;
+  font: 500 11px 'Montserrat', sans-serif;
+  letter-spacing: 1px;
+  cursor: pointer;
+  box-shadow: 0 5px 18px rgba(112,76,80,.18);
+}
+.music-toggle:hover { background: var(--darkgold); }
+
+/* PHONE-WIDTH INVITATION ON TABLETS AND DESKTOPS */
+body {
+  width: 100%;
+  max-width: 480px;
+  min-height: 100vh;
+  margin: 0 auto;
+  background: var(--ivory);
+  box-shadow: 0 0 35px rgba(112,76,80,.12);
+}
+.hero { min-height: 100svh; }
+.countdown-section { background-attachment: scroll; }
+
+/* Gentle reveal transitions for the original sections */
+.section, .countdown-section {
+  opacity: 0;
+  transform: translateY(22px);
+  transition: opacity .9s ease, transform .9s ease;
+}
+.section.revealed, .countdown-section.revealed {
+  opacity: 1;
+  transform: translateY(0);
+}
+.hero { opacity: 1; transform: none; }
+
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after {
+    animation-duration: .01ms !important;
+    transition-duration: .01ms !important;
+    scroll-behavior: auto !important;
+  }
+  .section, .countdown-section { opacity: 1; transform: none; }
+}
+
+
+/* REFINED MOBILE INVITATION + MATCHED COUPLE PHOTO FRAMES */
+body {
+  max-width: 430px;
+  width: 100%;
+  overflow-x: hidden;
+}
+.hero {
+  min-height: 100svh;
+  background-size: cover;
+  background-position: center center;
+}
+.hero-content {
+  width: min(100%, 390px);
+  padding: 18px 12px;
+}
+.hero .small-title {
+  font-size: clamp(9px, 2.3vw, 11px);
+  letter-spacing: clamp(2px, 1vw, 5px);
+}
+.hero .script {
+  font-size: clamp(36px, 9vw, 58px);
+  line-height: 1.12;
+}
+.hero h1 {
+  font-size: clamp(35px, 9vw, 58px);
+  line-height: 1.08;
+  overflow-wrap: anywhere;
+}
+.hero-date {
+  font-size: clamp(11px, 2.8vw, 14px);
+  letter-spacing: clamp(1px, .6vw, 3px);
+  line-height: 1.8;
+}
+
+/* Equal left/right photo frames: show the complete portrait in both frames. */
+.couple-grid {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) 28px minmax(0, 1fr);
+  align-items: start;
+  gap: 8px;
+  width: 100%;
+  max-width: 390px;
+  margin: 42px auto 0;
+}
+.person {
+  min-width: 0;
+  width: 100%;
+}
+.person img {
+  display: block;
+  width: 100%;
+  max-width: none;
+  height: auto;
+  aspect-ratio: 3 / 4;
+  object-fit: contain;
+  object-position: center;
+  padding: 4px;
+  background: #fff;
+  border: 5px solid #fff;
+  outline: 1px solid var(--gold);
+  outline-offset: 3px;
+}
+.person h3 {
+  font-size: clamp(22px, 5.5vw, 32px);
+  line-height: 1.15;
+  overflow-wrap: anywhere;
+  margin-top: 18px;
+}
+.person p {
+  font-size: clamp(8px, 2vw, 10px);
+  letter-spacing: clamp(1px, .5vw, 2px);
+  line-height: 1.5;
+}
+.couple-heart {
+  font-size: clamp(30px, 8vw, 48px);
+  padding-top: 145px;
+}
+
+/* The music control is an icon-only button in the top-right header.
+   It stays hidden until the invitation cover has been opened. */
+.music-header {
+  position: fixed;
+  z-index: 250;
+  top: 0;
+  left: 50%;
+  transform: translateX(-50%);
+  width: min(100%, 430px);
+  height: 62px;
+  display: flex;
+  justify-content: flex-end;
+  align-items: center;
+  padding: 8px 17px;
+  pointer-events: none;
+  opacity: 0;
+  visibility: hidden;
+  transition: opacity .5s ease, visibility .5s ease;
+}
+.music-header.visible {
+  opacity: 1;
+  visibility: visible;
+}
+.music-toggle {
+  position: static;
+  width: 42px;
+  height: 42px;
+  padding: 0;
+  border-radius: 50%;
+  display: grid;
+  place-items: center;
+  border: 1px solid var(--gold);
+  background: rgba(184,121,130,.96);
+  color: #fff;
+  box-shadow: 0 4px 14px rgba(112,76,80,.2);
+  pointer-events: auto;
+}
+.music-toggle:hover { background: var(--darkgold); }
+.music-icon {
+  font: 500 22px 'Montserrat', sans-serif;
+  line-height: 1;
+}
+
+/* Alternating entrance motion for headings, paragraphs and couple photos. */
+.reveal-left, .reveal-right, .reveal-up {
+  opacity: 0;
+  transition: opacity .9s ease, transform .9s cubic-bezier(.2,.7,.2,1);
+  will-change: opacity, transform;
+}
+.reveal-left { transform: translateX(-48px); }
+.reveal-right { transform: translateX(48px); }
+.reveal-up { transform: translateY(28px); }
+.reveal-left.is-visible, .reveal-right.is-visible, .reveal-up.is-visible {
+  opacity: 1;
+  transform: translate(0,0);
+}
+.person img {
+  transition: transform .8s cubic-bezier(.2,.7,.2,1), box-shadow .8s ease;
+}
+.person.is-visible img {
+  animation: photoSettle .95s .12s both;
+}
+@keyframes photoSettle {
+  from { transform: scale(.94); filter: blur(2px); }
+  to { transform: scale(1); filter: blur(0); }
+}
+
+/* Purple burst on opening: decorative transition only; the invitation palette remains unchanged. */
+.purple-burst {
+  position: absolute;
+  z-index: 5;
+  left: 50%;
+  top: 50%;
+  width: 22px;
+  height: 22px;
+  border-radius: 50%;
+  pointer-events: none;
+  opacity: 0;
+  transform: translate(-50%,-50%) scale(.1);
+  background:
+    radial-gradient(circle, rgba(255,255,255,.95) 0 3%, rgba(185,119,255,.95) 8%, rgba(126,64,190,.75) 22%, rgba(126,64,190,.28) 48%, transparent 70%);
+}
+.purple-burst.fire {
+  animation: purpleBlast 1.05s ease-out forwards;
+}
+@keyframes purpleBlast {
+  0% { opacity: 0; transform: translate(-50%,-50%) scale(.1); }
+  18% { opacity: 1; }
+  100% { opacity: 0; transform: translate(-50%,-50%) scale(42); }
+}
+.opening-screen.closed .opening-frame {
+  animation: coverFade .55s ease forwards;
+}
+@keyframes coverFade {
+  to { opacity: 0; transform: scale(.96) translateY(-12px); }
+}
+
+@media (max-width: 520px) {
+  .couple-grid {
+    grid-template-columns: minmax(0, 1fr) 24px minmax(0, 1fr);
+    gap: 6px;
+  }
+  .person img { height: auto; }
+  .couple-heart { padding-top: 110px; }
+}
+@media (prefers-reduced-motion: reduce) {
+  .reveal-left, .reveal-right, .reveal-up {
+    opacity: 1;
+    transform: none;
+    transition: none;
+  }
+}
+
+
+/* HERO MUSIC BUTTON — kept inside the document head */
+.speaker-icon {
+  width: 19px;
+  height: 19px;
+  fill: none;
+  stroke: currentColor;
+  stroke-width: 1.65;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+}
+
+/* Music control is attached to the hero/photo page only; no fixed header container. */
+.hero { position: relative; }
+.hero .music-toggle {
+  position: absolute;
+  z-index: 20;
+  top: 28px;
+  right: 26px;
+  bottom: auto;
+  width: 40px;
+  height: 40px;
+  min-width: 40px;
+  padding: 0;
+  border: 1px solid rgba(190,151,91,.28);
+  border-radius: 50%;
+  background: #fffdf9;
+  color: #bd9659;
+  box-shadow: 0 2px 9px rgba(75,57,42,.10);
+  display: grid;
+  place-items: center;
+  opacity: 0;
+  visibility: hidden;
+  pointer-events: none;
+  transition: opacity .45s ease, visibility .45s ease, transform .25s ease;
+}
+.hero .music-toggle.visible {
+  opacity: 1;
+  visibility: visible;
+  pointer-events: auto;
+}
+.hero .music-toggle:hover { transform: scale(1.06); background: #fff; }
+@media (max-width: 520px) {
+  .hero .music-toggle { top: 24px; right: 22px; width: 38px; height: 38px; min-width: 38px; }
+}
+
+
+/* FINAL COUPLE LAYOUT — two equal photo columns on every screen size */
+#couple .couple-grid {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) 30px minmax(0, 1fr);
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  width: 100%;
+  max-width: 390px;
+  margin: 42px auto 0;
+}
+
+#couple .person {
+  min-width: 0;
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+}
+
+#couple .person img {
+  display: block;
+  width: 100%;
+  max-width: none;
+  height: auto;
+  aspect-ratio: 3 / 4;
+  object-fit: contain;
+  object-position: center;
+  padding: 4px;
+  background: #fff;
+  border: 5px solid #fff;
+  outline: 1px solid var(--gold);
+  outline-offset: 3px;
+}
+
+#couple .person h3 {
+  width: 100%;
+  min-height: 2.35em;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin: 17px 0 4px;
+  color: var(--brown);
+  font-family: 'Cormorant Garamond', serif;
+  font-size: clamp(18px, 4.8vw, 27px);
+  font-weight: 700;
+  line-height: 1.15;
+  text-align: center;
+  overflow-wrap: anywhere;
+}
+
+#couple .person p {
+  width: 100%;
+  margin-top: 5px;
+  font-size: clamp(8px, 2vw, 10px);
+  letter-spacing: clamp(1px, .45vw, 2px);
+  line-height: 1.5;
+  text-align: center;
+}
+
+#couple .couple-heart {
+  align-self: center;
+  padding: 0;
+  margin: 0;
+  font-size: clamp(27px, 7vw, 42px);
+  line-height: 1;
+  text-align: center;
+}
+
+@media (max-width: 360px) {
+  #couple .couple-grid {
+    grid-template-columns: minmax(0, 1fr) 22px minmax(0, 1fr);
+    gap: 5px;
+  }
+
+  #couple .person h3 {
+    font-size: 17px;
+  }
+}
+
+
+
+/* FIX: keep the couple's names and ampersand centered without clipping */
+.hero .hero-content {
+  width: 100%;
+  max-width: 1000px;
+  padding-inline: 12px;
+}
+
+.hero h1 {
+  width: 100%;
+  max-width: 900px;
+  margin-inline: auto;
+  padding-inline: 8px;
+  overflow-wrap: anywhere;
+}
+
+.hero h1 > span {
+  display: block;
+  text-align: center;
+}
+
+.hero h1 .ampersand {
+  font-size: clamp(42px, 6vw, 65px);
+  line-height: 1;
+  margin: 2px 0 4px;
+}
+
+@media (max-width: 520px) {
+  .hero h1 {
+    font-size: clamp(38px, 10vw, 54px);
+    padding-inline: 14px;
+  }
+
+  .hero h1 .ampersand {
+    font-size: 46px;
+  }
+}
+#footerNames {
+  text-align: center;
+  line-height: 1.2;
+}
+
+#footerNames span {
+  display: block;
+  font-family: 'Great Vibes', cursive;
+  font-size: 45px;
+  color: var(--gold);
+  margin: 5px 0;
+}
+
+</style>
+</head>
+
+
+<body style="overflow:hidden;">
+
+<!-- OPENING INVITATION REVEAL -->
+<div class="opening-screen" id="openingScreen">
+  <div class="purple-burst" id="purpleBurst" aria-hidden="true"></div>
+  <div class="opening-frame">
+    <p class="opening-kicker">A WEDDING CELEBRATION</p>
+    <div class="opening-flower">❀</div>
+    <p class="script opening-script">Together with our families</p>
+    <h1 id="openingNames">Vinayakreddy <span>&</span> Chaitra</h1>
+    <div class="gold-line"></div>
+    <p class="opening-date">20 DECEMBER 2026</p>
+    <button class="btn opening-button" id="openInvitation">OPEN INVITATION</button>
+    <p class="opening-note">A little celebration of love</p>
+  </div>
+</div>
+
+<audio id="weddingMusic" loop preload="none">
+  <source src="D:\Reddy\music.mp3" type="audio/mpeg">
+</audio>
+
+<!-- Speaker icon belongs only to the main photo/hero page -->
+
+
+<!-- ==========================================
+     EDITABLE SISTER WEDDING DETAILS
+     CHANGE DETAILS HERE
+=========================================== -->
+
+<script>
+const WEDDING = {
+  bride: "Chaitra",
+  groom: "Vinayakreddy",
+
+  date: "December 20, 2026",
+  dateISO: "2026-12-20T12:20:00+05:30",
+  time: "12:20 PM",
+
+  venue: "Shri Sangameshwara Saba Bhavan AC Hall",
+  address: "Taliokti, Near MegaMart",
+
+  mapLink: "https://maps.google.com/maps?rlz=1C1CHZL_en-GBIN1208IN1208&sca_esv=a33e76d5f4498d2f&udm&fvr=1&pvq=Cg0vZy8xMWc4NnlrZzZnIgYKABACGAOJAa9_OZosZzBL&lqi=CjBzaHJpIHNhbmdhbWVzaHdhcmEgc2FiaGEgYmhhdmFuIGFjIGhhbGwgdGFsaWtvdGmSAQ13ZWRkaW5nX3ZlbnVlqgEA6gEcChoIChIWQ0lITTBvZ0tFSUNBZ0lDYXFzSEtWdw&vet=10CAAQoqAOahcKEwjgrcvcs52YAxUAAAAAHQAAAAAQDQ..i&cs=1&um=1&ie=UTF-8&fb=1&gl=in&sa=X&ftid=0x3bc7dd6c35c30a11:0x4b30672c9a397faf",
+
+  contacts: [
+    "9591687286",
+    "8904868779",
+    "7676949652"
+  ],
+
+  message: "Two souls, one destiny, and a lifetime of beautiful memories. As we begin our forever journey, we would be delighted to have you by our side. Your love and blessings mean everything to us.",
+
+  images: {
+    // Replace these with your own image filenames, e.g. "groom.jpg" and "bride.jpg".
+    // Keep the image files in the same folder as this HTML file.
+    groom: "D:/Reddy/bride.png",
+    bride: "D:/Reddy/groom.png"
+  }
+};
+</script>
+
+<!-- HERO -->
+
+<section class="hero" id="home">
+
+<button class="music-toggle" id="musicToggle" type="button"
+        aria-label="Play background music" title="Play music">
+  <svg class="speaker-icon" viewBox="0 0 24 24" aria-hidden="true">
+    <path d="M4 9v6h4l5 4V5L8 9H4Z" />
+    <path d="M16 9.5a4 4 0 0 1 0 5" />
+    <path d="M18.5 7a7.5 7.5 0 0 1 0 10" />
+  </svg>
+</button>
+
+<div class="hero-content">
+
+  <p class="small-title">Together With Our Families</p>
+
+  <p class="script">A beautiful beginning</p>
+
+<h1>
+  <span id="heroBride"></span>
+  <span class="ampersand">&</span>
+  <span id="heroGroom"></span>
+</h1>
+
+  <div class="gold-line"></div>
+
+  <p class="hero-date" id="heroDate"></p>
+
+</div>
+</section>
+
+<!-- INVITATION MESSAGE -->
+
+<section class="section intro" id="story">
+
+  <span class="flower left">❀</span>
+  <span class="flower right">❀</span>
+
+  <div class="intro-content reveal-up">
+
+    <p class="section-label">A Celebration Of Love</p>
+
+    <h2 class="section-title">With Love & Blessings</h2>
+
+    <p class="script">Our Forever Begins</p>
+
+    <div class="gold-line"></div>
+
+    <p id="invitationText"></p>
+
+    <p style="margin-top:25px">
+      With the blessings of our families,
+      we warmly invite you to celebrate
+      this beautiful occasion with us.
+    </p>
+
+  </div>
+</section>
+
+<!-- BRIDE AND GROOM -->
+
+<section class="section" id="couple">
+
+  <p class="section-label reveal-up">The Bride & Groom</p>
+
+  <h2 class="section-title reveal-up">Two Hearts, One Love</h2>
+
+  <div class="couple-grid">
+<div class="person">
+      <img id="bridePhoto" src="" alt="Bride">
+      <h3 id="brideName"></h3>
+      <p>THE BRIDE</p>
+    </div>
+
+     <div class="couple-heart reveal-up">&</div>
+
+    <div class="person">
+      <img id="groomPhoto" src="" alt="Groom">
+      <h3 id="groomName"></h3>
+      <p>THE GROOM</p>
+    </div>
+
+   
+
+    
+
+  </div>
+</section>
+
+<!-- COUNTDOWN -->
+
+<section class="section countdown-section">
+
+  <p class="section-label" style="color:#F0D5B0">
+    Save The Date
+  </p>
+
+  <h2 class="section-title">Counting Down To Forever</h2>
+
+  <p>Our special day is approaching</p>
+
+  <div class="countdown">
+
+    <div class="time-box">
+      <strong id="days">00</strong>
+      <span>Days</span>
+    </div>
+
+    <div class="time-box">
+      <strong id="hours">00</strong>
+      <span>Hours</span>
+    </div>
+
+    <div class="time-box">
+      <strong id="minutes">00</strong>
+      <span>Minutes</span>
+    </div>
+
+    <div class="time-box">
+      <strong id="seconds">00</strong>
+      <span>Seconds</span>
+    </div>
+
+  </div>
+
+  <p class="script" style="font-size:40px;color:#E7C995">
+    Forever Starts Here
+  </p>
+
+</section>
+
+<!-- WEDDING DETAILS -->
+
+<section class="section events" id="events">
+
+  <p class="section-label">Join Our Celebration</p>
+
+  <h2 class="section-title">Wedding Celebration</h2>
+
+  <p style="font-size:14px;line-height:2;margin-top:15px">
+    Your presence and blessings will make
+    our special day even more beautiful.
+  </p>
+
+  <div class="wedding-highlight">
+
+    <p class="script" style="font-size:45px">
+      Save Our Special Day
+    </p>
+
+    <p class="wedding-date" id="largeDate"></p>
+
+    <div class="gold-line"></div>
+
+    <p class="section-label">Auspicious Wedding Time</p>
+
+    <p class="wedding-time" id="largeTime"></p>
+
+    <div class="gold-line"></div>
+
+    <p class="section-label">Wedding Venue</p>
+
+    <h3 class="wedding-venue" id="largeVenue"></h3>
+
+    <p class="wedding-address" id="largeAddress"></p>
+
+  </div>
+
+</section>
+
+<!-- LOCATION -->
+
+<section class="section venue" id="venue">
+
+  <p class="section-label">Celebrate With Us</p>
+
+  <h2 class="section-title">Wedding Location</h2>
+
+  <div class="venue-card">
+
+    <p class="script" style="font-size:45px">
+      We Welcome You
+    </p>
+
+    <div class="gold-line"></div>
+
+    <h3 id="venueName"></h3>
+
+    <p id="venueAddress"></p>
+
+    <p style="font-size:24px;color:var(--darkgold);font-family:'Cormorant Garamond',serif">
+      <span id="venueDate"></span>
+    </p>
+
+    <a id="mapButton"
+       href="#"
+       target="_blank"
+       rel="noopener"
+       class="location-btn">
+       VIEW LOCATION
+    </a>
+
+  </div>
+
+</section>
+
+<!-- CONTACT -->
+
+<section class="section contact" id="contact">
+
+  <p class="section-label">Get In Touch</p>
+
+  <h2 class="section-title">Contact Our Family</h2>
+
+  <p style="font-size:14px;line-height:2;margin-top:15px">
+    For wedding information and assistance,
+    please contact our family.
+  </p>
+
+  <div class="contact-numbers" id="contactNumbers"></div>
+
+  <p class="script" style="font-size:45px">
+    We Can't Wait To Celebrate With You!
+  </p>
+
+</section>
+
+<!-- FOOTER -->
+
+<footer>
+
+  <p class="script">Together Forever</p>
+
+  <h2 id="footerNames"></h2>
+
+  <div class="gold-line"></div>
+
+  <p id="footerDate"></p>
+
+  <p id="footerTime"></p>
+
+  <p style="margin-top:25px">
+    Two Souls, One Destiny,
+    A Lifetime Of Beautiful Memories.
+  </p>
+
+  <div class="footer-bottom">
+    MADE WITH LOVE | WEDDING CELEBRATION
+  </div>
+
+</footer>
+
+<!-- JAVASCRIPT -->
+
+<script>
+
+/* LOAD ALL WEDDING DETAILS */
+
+const $ = id => document.getElementById(id);
+
+$("heroGroom").textContent = WEDDING.groom;
+$("heroBride").textContent = WEDDING.bride;
+
+$("groomName").textContent = WEDDING.groom;
+$("brideName").textContent = WEDDING.bride;
+
+$("heroDate").textContent =
+  WEDDING.date.toUpperCase() + " | " + WEDDING.time;
+
+$("invitationText").textContent = WEDDING.message;
+
+$("groomPhoto").src = WEDDING.images.groom;
+$("bridePhoto").src = WEDDING.images.bride;
+
+$("largeDate").textContent = WEDDING.date;
+$("largeTime").textContent = WEDDING.time;
+$("largeVenue").textContent = WEDDING.venue;
+$("largeAddress").textContent = WEDDING.address;
+
+$("venueName").textContent = WEDDING.venue;
+$("venueAddress").textContent = WEDDING.address;
+$("venueDate").textContent = WEDDING.date + " | " + WEDDING.time;
+
+$("mapButton").href = WEDDING.mapLink;
+
+$("footerNames").innerHTML =
+  `${WEDDING.bride}<span>&</span>${WEDDING.groom}`;
+
+$("footerDate").textContent = WEDDING.date;
+$("footerTime").textContent = WEDDING.time;
+
+/* CONTACT NUMBERS */
+
+WEDDING.contacts.forEach(number => {
+
+  const link = document.createElement("a");
+
+  link.href = "tel:" + number;
+
+  link.textContent = "☎ " + number;
+
+  $("contactNumbers").appendChild(link);
+
+});
+
+/* COUNTDOWN TIMER */
+
+function updateCountdown() {
+
+  const weddingDate = new Date(WEDDING.dateISO).getTime();
+
+  const distance = weddingDate - Date.now();
+
+  if(distance <= 0) {
+
+    ["days","hours","minutes","seconds"].forEach(id => {
+      $(id).textContent = "00";
+    });
+
+    return;
+  }
+
+  $("days").textContent =
+    String(Math.floor(distance / 86400000)).padStart(2,"0");
+
+  $("hours").textContent =
+    String(Math.floor((distance / 3600000) % 24)).padStart(2,"0");
+
+  $("minutes").textContent =
+    String(Math.floor((distance / 60000) % 60)).padStart(2,"0");
+
+  $("seconds").textContent =
+    String(Math.floor((distance / 1000) % 60)).padStart(2,"0");
+
+}
+
+updateCountdown();
+
+setInterval(updateCountdown,1000);
+
+/* OPENING REVEAL, PURPLE BURST AND ICON-ONLY MUSIC CONTROL */
+const weddingMusic = $("weddingMusic");
+const musicToggle = $("musicToggle");
+const openingScreen = $("openingScreen");
+const purpleBurst = $("purpleBurst");
+
+$("openingNames").innerHTML =
+  `${WEDDING.bride} <span>&</span> ${WEDDING.groom}`;
+document.querySelector(".opening-date").textContent = WEDDING.date.toUpperCase();
+
+function updateMusicIcon() {
+  const playing = !weddingMusic.paused;
+  musicToggle.innerHTML = `<svg class="speaker-icon" viewBox="0 0 24 24" aria-hidden="true">
+    <path d="M4 9v6h4l5 4V5L8 9H4Z"></path>
+    ${playing ? '<path d="M16 9.5a4 4 0 0 1 0 5"></path><path d="M18.5 7a7.5 7.5 0 0 1 0 10"></path>' : '<path d="m17 9 4 6m0-6-4 6"></path>'}
+  </svg>`;
+  musicToggle.setAttribute("aria-label", playing ? "Pause background music" : "Play background music");
+  musicToggle.title = playing ? "Pause music" : "Play music";
+}
+
+$("openInvitation").addEventListener("click", () => {
+  purpleBurst.classList.remove("fire");
+  void purpleBurst.offsetWidth;
+  purpleBurst.classList.add("fire");
+
+  openingScreen.classList.add("closed");
+  document.body.style.overflow = "";
+  musicToggle.classList.add("visible");
+
+  // Music starts only when the visitor taps the icon in the page header.
+  updateMusicIcon();
+  window.setTimeout(() => openingScreen.remove(), 1150);
+});
+
+musicToggle.addEventListener("click", async () => {
+  if (weddingMusic.paused) {
+    try {
+      await weddingMusic.play();
+    } catch (error) {
+      // The browser may block playback until another user interaction.
+    }
+  } else {
+    weddingMusic.pause();
+  }
+  updateMusicIcon();
+});
+
+/* ALTERNATING LEFT / RIGHT SCROLL ENTRANCES */
+const extraMotionItems = document.querySelectorAll(
+  ".events .event-card, .venue .venue-card, .contact .contact-numbers, footer h2, footer .script"
+);
+extraMotionItems.forEach((item, index) => {
+  item.classList.add(index % 2 === 0 ? "reveal-left" : "reveal-right");
+});
+const animatedItems = document.querySelectorAll(
+  ".reveal-left, .reveal-right, .reveal-up, .person"
+);
+if ("IntersectionObserver" in window) {
+  const motionObserver = new IntersectionObserver((entries, observer) => {
+    entries.forEach(entry => {
+      if (entry.isIntersecting) {
+        entry.target.classList.add("is-visible");
+        observer.unobserve(entry.target);
+      }
+    });
+  }, { threshold: 0.16 });
+
+  animatedItems.forEach(item => motionObserver.observe(item));
+} else {
+  animatedItems.forEach(item => item.classList.add("is-visible"));
+}
+
+/* KEEP THE ORIGINAL SECTION REVEAL */
+const revealSections = document.querySelectorAll(".section, .countdown-section");
+if ("IntersectionObserver" in window) {
+  const revealObserver = new IntersectionObserver((entries, observer) => {
+    entries.forEach(entry => {
+      if (entry.isIntersecting) {
+        entry.target.classList.add("revealed");
+        observer.unobserve(entry.target);
+      }
+    });
+  }, { threshold: 0.12 });
+
+  revealSections.forEach(section => revealObserver.observe(section));
+} else {
+  revealSections.forEach(section => section.classList.add("revealed"));
+}
+</script>
+
+</body>
+</html>
